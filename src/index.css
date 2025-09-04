@@ -1,0 +1,10 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  background-color: #D8125B; 
+  /* background: linear-gradient(#FBD3E9,#BB377D); */
+}
